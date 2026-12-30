@@ -9,5 +9,5 @@ Esto sin contar los registros que no constan su edad.
 
 <ins>Grafico personas_por_plazo_y_edad<ins>
   
-Queremos mostrar la cantidad de personas que se inscribieron segun su edad y el plazo que se le exige a cada uno.
-Este ultimo item va a depender del país de nacionalidad previa, del país de nacimiento, de los vínculos familiares con personas de nacionalidad española, del motivo de la autorización de residencia o de la condición de sefardí.
+Queremos mostrar la cantidad de personas que se inscribieron según su edad y el plazo que se le exige a cada uno.
+Este último item va a depender del país de nacionalidad previa, del país de nacimiento, de los vínculos familiares con personas de nacionalidad española, del motivo de la autorización de residencia o de la condición de sefardí.
