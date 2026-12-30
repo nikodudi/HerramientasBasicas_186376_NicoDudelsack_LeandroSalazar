@@ -18,7 +18,7 @@ Variables: 9 columnas (7 de tipo categórico/texto y 2 numéricas enteras).
 Tamaño en memoria: 18,5+ MB.
 Valores no nulos (inspección inicial): 269.137 registros completos en las 9 columnas según `df.info()`.
 
-Variables principales
+Variables principales:
 
 Variable | Tipo | Descripción 
 `Comunidad_autonoma` | `object` | Comunidad autónoma registrada |
