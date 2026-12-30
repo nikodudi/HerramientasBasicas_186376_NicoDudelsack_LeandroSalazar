@@ -1,15 +1,18 @@
 En este apartado se explica un poco las variables usadas como atributos y sus distintas alternativas.
 
-** VARIABLES RELATIVAS A LA RESIDENCIA **
+**VARIABLES RELATIVAS A LA RESIDENCIA**
 
 Dado que el plazo exigido es muy diferente en función de la nacionalidad previa de la persona solicitante, se han construido los siguientes grupos:
-GRUPO DE NACIONALIDAD SEGÚN PLAZO DE ACCESO A LA NACIONALIDAD ESPAÑOLA
+
+<ins>GRUPO DE NACIONALIDAD SEGÚN PLAZO DE ACCESO A LA NACIONALIDAD ESPAÑOLA<ins>
 - UE28 y AELC menos Portugal: personas sujetas al plazo de diez años de residencia legal y continuada y originarias de algún Estado Miembro de la UE-28 o AELC, que disfrutan de los derechos de libre circulación, excluido Portugal.
 - UE27 y AELC menos Portugal: personas sujetas al plazo de diez años de residencia legal y continuada y originarias de algún Estado Miembro de la UE-27 o AELC, que disfrutan de los derechos de libre circulación, excluido Portugal.
 - Iberoamérica plus: personas sujetas al plazo de dos años de residencia legal y continuada (Países Iberoamericanos, Andorra, Filipinas, Guinea Ecuatorial, Portugal o sefardíes).
 - Resto de países: el resto de las personas extranjeras sujetas también al plazo de diez años y que no tienen nacionalidad previa de un país UE/AELC.
 
-PLAZO EXIGIDO: tiempo mínimo de residencia legal, continuada e inmediatamente anterior a la solicitud exigido por el artículo 22 del Código Civil para poder acceder a la nacionalidad por residencia.
+<ins>PLAZO EXIGIDO:<ins>
+  
+Es el tiempo mínimo de residencia legal, continuada e inmediatamente anterior a la solicitud exigido por el artículo 22 del Código Civil para poder acceder a la nacionalidad por residencia.
 Depende del país de nacionalidad previa, del país de nacimiento, de los vínculos familiares con personas de nacionalidad española, del motivo de la autorización de residencia o de la condición de sefardí.
 
 Se distinguen los siguientes plazos que dan acceso a la nacionalidad española por residencia:
