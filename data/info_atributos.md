@@ -1,4 +1,4 @@
-En este apartado se explica un poco las variables usadas como atributos y sus distintas alternativas.
+En este apartado se explican un poco las variables usadas como atributos y sus distintas alternativas.
 
 **VARIABLES RELATIVAS A LA RESIDENCIA**
 
