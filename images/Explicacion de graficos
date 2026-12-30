@@ -7,4 +7,5 @@ Veremos que de 35 a 49 años es la edad que mas inscriptos tiene (37.21% del tot
 Esto sin contar los registros que no constan su edad.
 
 Grafico personas_por_plazo_y_edad
-Queremos mostrar la cantidad de personas que se inscribieron segun su edad y el plazo que se exige segun su nacionalidad, documentacion disponible o condicion 
+Queremos mostrar la cantidad de personas que se inscribieron segun su edad y el plazo que se le exige a cada uno.
+Este ultimo item va a depender del país de nacionalidad previa, del país de nacimiento, de los vínculos familiares con personas de nacionalidad española, del motivo de la autorización de residencia o de la condición de sefardí.
