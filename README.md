@@ -4,13 +4,13 @@ Este proyecto analiza la evolución y el perfil demográfico y territorial de la
 
 La carga, limpieza inicial y exploración descriptiva se realizaron en Python (Google Colab y pandas).
 
-Objetivo del proyecto
+Objetivo del proyecto:
 Analizar la evolución anual de las concesiones de nacionalidad (`Periodo` 2009–2025).
 Explorar la distribución geográfica por comunidad autónoma y provincia.
 Caracterizar el perfil de las personas concesionarias según país/grupo de nacionalidad, sexo, grupo de edad y plazo de residencia exigido.
 Documentar de forma reproducible el proceso de limpieza y verificación de calidad de los datos.
 
-Dataset utilizado
+Dataset utilizado:
 Archivo: `Concesiones_nacionalidad.xlsx` (alojado en Google Drive).
 Período: 2009 – 2025.
 Registros: 269.137 filas.
@@ -37,8 +37,7 @@ Acceso a datos: montaje de Google Drive y autenticación para integración con G
 Normalización de encabezados: estandarización de nombres de columnas eliminando espacios en los extremos y aplicando formato capitalizado (`df.columns.str.strip().str.capitalize()`).
 Exploración inicial: inspección de tipos de datos, conteo de no nulos (`df.info()`), visualización de primeros registros (`df.head()`), estadísticas descriptivas (`df.describe().round(2)`) y chequeo explícito de nulos (`df.isnull().sum()`).
 
-Herramientas utilizadas
-
+Herramientas utilizadas:
 Python (`pandas`, `gspread`) en Google Colab: carga, limpieza, análisis exploratorio y conexión con Google Sheets.
 Google Drive / Google Sheets: almacenamiento de la fuente de datos.
 GitHub: control de versiones y publicación.
